@@ -68,4 +68,44 @@ contracts{
     Token?: Token,
 }[]
 ```
+### getAllHolder
+获取ERC20 holder
+```bash
+import {getAllHolder} from "dandao"
+
+insertItem{
+    chain_id: number,
+    name: string,
+    symbol: string,
+    decimals: string | number,
+    total_supply: string | number,
+    owner: string,
+    address: string,
+    is_add_liquidity: number,
+    is_remove_liquidity: number,
+    is_get_swap_fee: number,
+    pools: string,
+    liquidity_pools: any,
+    reserve0: string | number,
+    first_price: string,
+    liquidity_total: string | number,
+    creator: string,
+    update_time: number,
+    create_time: number,
+    buy_fee?: number,
+    sell_fee?: number,
+    block_number?: number,
+    jsonPools?: any,
+    LiquidityPools?: any,
+    Token?: Token,
+}
+
+let holders = await getAllHolder(contract:insertItem, chainId:number)
+
+holders{
+  address:string,
+  balance:string,
+  percent:number
+}[]
+```
 
