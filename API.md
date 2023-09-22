@@ -154,6 +154,41 @@ let names = await batchQueryENSname(addresses:string[])
 names: <string name || string undefind>[]
 
 ```
+### batchCheckBalance
+批量获取地址eth余额
+```bash
+import {batchCheckBalance} from "dandao"
+
+let balances = await batchCheckBalance(addresses:string[], chainId:number)
+
+balances{
+    contractAddr: string;
+    addr: string;
+    decimals: number;
+    balance: string;
+}[]
+
+```
+### batchCheckERC20Balance
+批量获取地址ERC20余额
+```bash
+import {batchCheckERC20Balance} from "dandao"
+
+checkERC20Item{
+    contractAddr: string,
+    owner: string
+}
+
+let balances = await batchCheckERC20Balance(checkERC20Items: checkERC20Item[], chainId: number)
+
+balances{
+    contractAddr: string;
+    addr: string;
+    decimals: number;
+    balance: string;
+}[]
+
+```
 
 
 
