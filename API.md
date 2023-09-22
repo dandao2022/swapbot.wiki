@@ -108,4 +108,52 @@ holders{
   percent:number
 }[]
 ```
+### fastGetPrice
+快速获取ERC20 token 价格
+```bash
+import {fastGetPrice} from "dandao"
+
+let price = await fastGetPrice(address:string, chainId:number)
+
+price{
+   price:{
+      ETH:string,
+      [symbol]:string
+   }||undefind,
+   decimals:number
+}
+
+```
+### fastGetAmountOut
+快速获取 ERC20 token 卖出 ETH 数量
+```bash
+import {fastGetAmountOut} from "dandao"
+
+let amoutOut= await fastGetAmountOut(address:string, amountOut:bigNumber string, chainId:number)
+
+amoutOut: bigNumebr string || ""
+
+```
+### fastGetAmountIn
+快速获取 ETH 买入 ERC20 token 数量
+```bash
+import {fastGetAmountIn} from "dandao"
+
+let amoutIn= await fastGetAmountIn(address:string, amountIn:bigNumber string, chainId:number)
+
+amoutIn: bigNumebr string || ""
+
+```
+### batchQueryENSname
+批量获取eth地址ens名称
+```bash
+import {batchQueryENSname} from "dandao"
+
+let names = await batchQueryENSname(addresses:string[])
+
+names: <string name || string undefind>[]
+
+```
+
+
 
