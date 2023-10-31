@@ -230,6 +230,16 @@ balances{
 }[]
 
 ```
+### batchMintEths
+批量mint铭文代币
+```bash
+import {batchMintEths} from "dandao"
+
+let result = await batchMintEths(chainId: number, id:number(erc20的id), name:string, amt:number, count:number(需要mint的数量),privateKey:string)
+
+result boolean
+
+```
 
 
 
